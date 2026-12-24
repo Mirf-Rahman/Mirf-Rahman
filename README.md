@@ -1,35 +1,19 @@
-# Hi, I'm Mir Rahman 👋
+<div align="center">
 
-Welcome to my GitHub profile.
+<a href="https://mirf-rahman.vercel.app"><picture><source media="(max-width: 600px)" srcset="images/banner-phone.svg"><img src="images/banner.svg" width="100%" alt="Hi, I’m Mir Faiyazur Rahman, a full stack developer and a computer science and data science student in Montréal. I build complete web apps, from the database to the interface."></picture></a>
 
-### 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mir%20Rahman-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/faiyazur-rahman-mir-828173309)
-[![Gmail](https://img.shields.io/badge/Email-mirfaiyazrahman@gmail.com%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:mirfaiyazrahman@gmail.com)
+<a href="https://mirf-rahman.vercel.app"><picture><source media="(max-width: 600px)" srcset="images/portfolio-phone.svg"><img src="images/portfolio.svg" width="33.3%" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/faiyazur-rahman-mir-828173309"><picture><source media="(max-width: 600px)" srcset="images/linkedin-phone.svg"><img src="images/linkedin.svg" width="33.3%" alt="LinkedIn"></picture></a><a href="mailto:mirfaiyazrahman@gmail.com"><picture><source media="(max-width: 600px)" srcset="images/email-phone.svg"><img src="images/email.svg" width="33.3%" alt="Email"></picture></a>
 
----
+</div>
 
-### 🏆 GitHub Trophies
-[![trophy](https://github-trophies.vercel.app/?username=Mirf-Rahman&theme=onedark&no-frame=true&margin-w=4&margin-h=4&row=1)](https://github.com/lucthienphong1120/github-trophies)
----
+### What I build with
 
-### 📊 My GitHub Stats
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,ts,python,kotlin,docker,mysql,postgres,linux,git&perline=12" alt="Tech stack" />
+<picture><source media="(max-width: 600px)" srcset="images/tools-phone.svg"><img src="images/tools.svg" width="100%" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Java, Spring Boot, Python, Kotlin, Rust, PostgreSQL, MySQL, Docker, Linux and Git"></picture>
 
+### My streak
 
-<table>
-  <tr>
-    <td>
-      <img height="150" src="https://github-readme-stats-fast.vercel.app/api?username=Mirf-Rahman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    </td>
-    <td>
-      <img height="150" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mirf-Rahman&layout=compact&theme=tokyonight&hide_border=true" />
-    </td>
-  </tr>
-</table>
+<picture><source media="(max-width: 600px)" srcset="images/streak-phone.svg"><img src="images/streak.svg" width="100%" alt="Total contributions, current streak and longest streak"></picture>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mirf-Rahman&theme=tokyonight&hide_border=false" />
-<!---
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Mirf-Rahman&repo=YOUR_REPO_NAME)](https://github.com/Mirf-Rahman/YOUR_REPO_NAME)
---->
+### My records
 
-![](https://komarev.com/ghpvc/?username=Mirf-Rahman&color=blueviolet&style=flat-square)
+<picture><source media="(max-width: 600px)" srcset="images/records-phone.svg"><img src="images/records.svg" width="100%" alt="Best day, active days, pull requests, languages and years on GitHub"></picture>
